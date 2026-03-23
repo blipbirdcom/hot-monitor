@@ -5,4 +5,9 @@ coverage/
 .env
 .env.*
 apps/server/data/
+apps/server/apps/server/data/
+*.db
+*.db-shm
+*.db-wal
+*.tsbuildinfo
 *.log
