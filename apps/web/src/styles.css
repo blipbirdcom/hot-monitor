@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg: #07111e;
+  --panel: rgba(6, 17, 31, 0.78);
+  --panel-strong: rgba(9, 23, 41, 0.92);
+  --line: rgba(132, 220, 198, 0.18);
+  --signal: #95f3d2;
+  --accent: #ff8a3d;
+  --ice: #8bc7ff;
+  --danger: #ff6f61;
+  --text: #ebf7ff;
+  --muted: #8da3b7;
+  font-family: "Space Grotesk", "IBM Plex Sans", "Segoe UI Variable", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(94, 241, 194, 0.14), transparent 32%),
+    radial-gradient(circle at top right, rgba(255, 138, 61, 0.12), transparent 24%),
+    linear-gradient(135deg, #05101c 0%, #081425 38%, #031018 100%);
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.grid-glow {
+  background-image:
+    linear-gradient(rgba(149, 243, 210, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(149, 243, 210, 0.06) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.signal-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--signal);
+  box-shadow: 0 0 18px rgba(149, 243, 210, 0.9);
+}
+
+.heat-ring {
+  position: relative;
+}
+
+.heat-ring::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: inherit;
+  border: 1px solid rgba(149, 243, 210, 0.16);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pulse-in {
+    animation: pulse-in 600ms ease-out;
+  }
+}
+
+@keyframes pulse-in {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

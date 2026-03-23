@@ -1,0 +1,23 @@
+{
+  "skill_name": "hot-monitor-scout",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我查一下 GPT-5 最近有没有新热点，重点看多源交叉验证结果。",
+      "expected_output": "应该调用本地 Hot Monitor，触发关键词扫描，并返回热点摘要、来源和置信度说明。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "监控 Anthropic 最近两天的动态，特别是 Twitter 和网页搜索同时出现的信号。",
+      "expected_output": "应该说明是否具备 Twitter 覆盖，返回热点条目并标出来源覆盖情况。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "快速扫一下 OpenAI 的最新讨论，告诉我现在是否值得发通知。",
+      "expected_output": "应该返回热点列表，并明确 shouldNotify 背后的依据或局限。",
+      "files": []
+    }
+  ]
+}
